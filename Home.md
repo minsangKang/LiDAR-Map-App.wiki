@@ -2,11 +2,13 @@
 <img width="1289" alt="application architecture" src="https://user-images.githubusercontent.com/65349445/232500297-dd228118-4184-4a94-86f0-490edb1c2eb8.png">
 
 # Documentation
-- 과제기획서 1차
-- 과제기획서 2차
-- 상세요구사항명세서 1차
-- 상세요구사항명세서 2차
-- Figma
+- [과제기획서 1차](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/%EA%B3%BC%EC%A0%9C%EA%B8%B0%ED%9A%8D%EC%84%9C-1%EC%B0%A8)
+- [과제기획서 2차](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/%EA%B3%BC%EC%A0%9C%EA%B8%B0%ED%9A%8D%EC%84%9C-2%EC%B0%A8)
+- [상세요구사항명세서 1차](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/%EC%83%81%EC%84%B8%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%AA%85%EC%84%B8%EC%84%9C-1%EC%B0%A8)
+- [상세요구사항명세서 2차](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/%EC%83%81%EC%84%B8%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%AA%85%EC%84%B8%EC%84%9C-2%EC%B0%A8)
+- [상세설계서 1차](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/%EC%83%81%EC%84%B8%EC%84%A4%EA%B3%84%EC%84%9C-1%EC%B0%A8)
+- [상세설계서 2차](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/%EC%83%81%EC%84%B8%EC%84%A4%EA%B3%84%EC%84%9C-2%EC%B0%A8)
+- [Figma](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/Figma)
 
 # References
 - [Displaying a Point Cloud Using Scene Depth](https://developer.apple.com/documentation/arkit/environmental_analysis/displaying_a_point_cloud_using_scene_depth)
