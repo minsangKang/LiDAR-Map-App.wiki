@@ -9,7 +9,7 @@
 - [상세설계서 1차](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/%EC%83%81%EC%84%B8%EC%84%A4%EA%B3%84%EC%84%9C-1%EC%B0%A8)
 - [상세설계서 2차](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/%EC%83%81%EC%84%B8%EC%84%A4%EA%B3%84%EC%84%9C-2%EC%B0%A8)
 - [Figma](https://github.com/FreeDeveloper97/point-cloud-with-lidar/wiki/Figma)
-- [타이퍼스-발표-PPT.pdf](https://github.com/FreeDeveloper97/LiDAR-Map-App/files/12045923/타이퍼스-발표-PPT.pdf)
+- [타이퍼스-발표-PPT.pdf](https://github.com/FreeDeveloper97/LiDAR-Map-App/files/12045923/-.-PPT.pdf)
 - [타이퍼스_최종보고서.docx](https://github.com/FreeDeveloper97/LiDAR-Map-App/files/12045925/_.docx)
 
 
